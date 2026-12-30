@@ -1,6 +1,6 @@
 # Excel Sales Dashboard
 
-A simple, clean **Microsoft Excel Sales Dashboard** analyzing **120 retail orders** across **Jan 2026 – Dec 2026**, with all values formatted in **Indian Rupees (₹)**.
+A simple, clean **Microsoft Excel Sales Dashboard** for **E-Commerce Items Sale Analysis**, covering **120 retail orders** across **Jan 2026 – Dec 2026** with all values formatted in **Indian Rupees (₹)**.
 
 ## Overview
 
@@ -22,8 +22,8 @@ A simple, clean **Microsoft Excel Sales Dashboard** analyzing **120 retail order
 
 1. **`Dashboard`** — Single-page summary featuring:
    - **4 KPI Cards** (`Total Sales`, `Total Profit`, `Total Orders`, `Avg Order Value`) powered by `SUM`, `COUNTA`, and `AVERAGE`.
-   - **Monthly Sales (₹) — 2026** column chart.
-   - **Sales Share by Region** doughnut chart (`North`, `South`, `East`, `West`).
+   - **Monthly Sales (₹) — 2026** line chart.
+   - **Sales Share by Region** pie chart (`North`, `South`, `East`, `West`).
    - **Sales by Category (₹)** horizontal bar chart (`Electronics`, `Clothing`, `Home & Kitchen`, `Beauty`).
    - **Payment Mode Summary** table (`UPI`, `Card`, `Cash on Delivery`).
 2. **`Summary`** — Calculation tables built with basic `SUMIF`, `COUNTIF`, and `SUM` formulas that drive every chart automatically.
