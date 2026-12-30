@@ -1,0 +1,121 @@
+Order_ID,Date,Month,Region,City,Category,Product,Payment_Mode,Qty,Unit_Price,Cost
+ORD-001,2026-01-01,Jan,West,Pune,Home & Kitchen,Mixer Grinder,UPI,1,3299,2111
+ORD-002,2026-01-10,Jan,East,Kolkata,Beauty,Vitamin C Serum,UPI,3,699,734
+ORD-003,2026-01-11,Jan,North,Jaipur,Home & Kitchen,Mixer Grinder,UPI,1,3299,2111
+ORD-004,2026-01-13,Jan,East,Kolkata,Clothing,Sneakers,Card,2,2499,2749
+ORD-005,2026-01-16,Jan,East,Bhubaneswar,Beauty,Sunscreen SPF 50,UPI,2,499,339
+ORD-006,2026-01-16,Jan,South,Hyderabad,Beauty,Vitamin C Serum,Card,1,699,245
+ORD-007,2026-01-17,Jan,North,Jaipur,Electronics,Smartphone,Cash on Delivery,1,18999,14819
+ORD-008,2026-01-19,Jan,North,Delhi,Clothing,Sneakers,Cash on Delivery,3,2499,4123
+ORD-009,2026-01-22,Jan,South,Hyderabad,Home & Kitchen,Mixer Grinder,Cash on Delivery,3,3299,6334
+ORD-010,2026-01-28,Jan,North,Jaipur,Electronics,Wireless Earbuds,Card,1,1999,1239
+ORD-011,2026-02-01,Feb,South,Chennai,Electronics,Smartphone,Card,1,18999,14819
+ORD-012,2026-02-03,Feb,East,Patna,Electronics,Power Bank 20000mAh,Card,1,1599,927
+ORD-013,2026-02-06,Feb,South,Hyderabad,Beauty,Hair Care Kit,Card,3,899,1025
+ORD-014,2026-02-07,Feb,West,Ahmedabad,Electronics,Wireless Earbuds,UPI,2,1999,2479
+ORD-015,2026-02-08,Feb,West,Mumbai,Beauty,Hair Care Kit,Card,2,899,683
+ORD-016,2026-02-10,Feb,East,Patna,Beauty,Hair Care Kit,UPI,2,899,683
+ORD-017,2026-02-11,Feb,West,Ahmedabad,Home & Kitchen,Mixer Grinder,Card,4,3299,8445
+ORD-018,2026-02-13,Feb,West,Pune,Electronics,Bluetooth Speaker,Card,1,2499,1499
+ORD-019,2026-02-18,Feb,South,Hyderabad,Home & Kitchen,Mixer Grinder,Cash on Delivery,2,3299,4223
+ORD-020,2026-02-18,Feb,East,Kolkata,Clothing,Cotton Kurta,Cash on Delivery,1,999,480
+ORD-021,2026-02-23,Feb,South,Bengaluru,Beauty,Sunscreen SPF 50,Card,2,499,339
+ORD-022,2026-03-03,Mar,North,Jaipur,Clothing,Casual Shirt,Cash on Delivery,2,1299,1299
+ORD-023,2026-03-03,Mar,West,Pune,Home & Kitchen,Bedsheet Set,Cash on Delivery,1,1499,750
+ORD-024,2026-03-04,Mar,West,Ahmedabad,Clothing,Cotton Kurta,Cash on Delivery,3,999,1439
+ORD-025,2026-03-07,Mar,South,Hyderabad,Electronics,Wireless Earbuds,Cash on Delivery,1,1999,1239
+ORD-026,2026-03-10,Mar,North,Lucknow,Electronics,Wireless Earbuds,Card,1,1999,1239
+ORD-027,2026-03-12,Mar,West,Pune,Beauty,Hair Care Kit,UPI,2,899,683
+ORD-028,2026-03-17,Mar,North,Jaipur,Electronics,Smartwatch,Cash on Delivery,1,3499,2274
+ORD-029,2026-03-19,Mar,West,Pune,Clothing,Denim Jeans,UPI,1,1899,987
+ORD-030,2026-03-23,Mar,North,Lucknow,Home & Kitchen,Study Lamp,UPI,1,1199,623
+ORD-031,2026-03-23,Mar,East,Kolkata,Home & Kitchen,Stainless Bottle Set,Card,1,799,360
+ORD-032,2026-03-26,Mar,North,Jaipur,Clothing,Denim Jeans,UPI,2,1899,1975
+ORD-033,2026-04-05,Apr,East,Patna,Electronics,Smartphone,UPI,1,18999,14819
+ORD-034,2026-04-10,Apr,North,Jaipur,Clothing,Cotton Kurta,Cash on Delivery,1,999,480
+ORD-035,2026-04-13,Apr,North,Lucknow,Electronics,Bluetooth Speaker,UPI,3,2499,4498
+ORD-036,2026-04-15,Apr,West,Pune,Electronics,Power Bank 20000mAh,Cash on Delivery,1,1599,927
+ORD-037,2026-04-19,Apr,West,Ahmedabad,Home & Kitchen,Stainless Bottle Set,Card,1,799,360
+ORD-038,2026-04-26,Apr,East,Kolkata,Clothing,Cotton Kurta,UPI,3,999,1439
+ORD-039,2026-04-30,Apr,East,Bhubaneswar,Beauty,Perfume 50ml,Cash on Delivery,3,1199,1439
+ORD-040,2026-05-01,May,North,Delhi,Electronics,Power Bank 20000mAh,Card,4,1599,3710
+ORD-041,2026-05-02,May,West,Pune,Clothing,Denim Jeans,UPI,2,1899,1975
+ORD-042,2026-05-06,May,West,Pune,Home & Kitchen,Bedsheet Set,UPI,3,1499,2248
+ORD-043,2026-05-13,May,South,Chennai,Clothing,Casual Shirt,UPI,3,1299,1948
+ORD-044,2026-05-15,May,West,Mumbai,Electronics,Smartwatch,Card,1,3499,2274
+ORD-045,2026-05-18,May,West,Pune,Home & Kitchen,Stainless Bottle Set,Card,2,799,719
+ORD-046,2026-05-21,May,North,Lucknow,Clothing,Denim Jeans,UPI,3,1899,2962
+ORD-047,2026-05-22,May,West,Mumbai,Home & Kitchen,Mixer Grinder,UPI,1,3299,2111
+ORD-048,2026-05-23,May,East,Kolkata,Electronics,Smartphone,Card,1,18999,14819
+ORD-049,2026-05-27,May,North,Jaipur,Clothing,Sneakers,Card,3,2499,4123
+ORD-050,2026-06-03,Jun,East,Bhubaneswar,Home & Kitchen,Study Lamp,Card,1,1199,623
+ORD-051,2026-06-04,Jun,West,Mumbai,Electronics,Smartwatch,Cash on Delivery,3,3499,6823
+ORD-052,2026-06-05,Jun,North,Jaipur,Beauty,Perfume 50ml,Card,1,1199,480
+ORD-053,2026-06-11,Jun,North,Delhi,Beauty,Sunscreen SPF 50,Cash on Delivery,3,499,509
+ORD-054,2026-06-13,Jun,South,Hyderabad,Home & Kitchen,Mixer Grinder,UPI,1,3299,2111
+ORD-055,2026-06-14,Jun,North,Jaipur,Electronics,Smartwatch,UPI,1,3499,2274
+ORD-056,2026-06-21,Jun,East,Kolkata,Electronics,Bluetooth Speaker,Card,1,2499,1499
+ORD-057,2026-06-28,Jun,West,Mumbai,Beauty,Vitamin C Serum,UPI,2,699,489
+ORD-058,2026-06-29,Jun,South,Hyderabad,Electronics,Smartwatch,UPI,2,3499,4549
+ORD-059,2026-07-01,Jul,West,Ahmedabad,Electronics,Smartwatch,UPI,1,3499,2274
+ORD-060,2026-07-03,Jul,West,Ahmedabad,Beauty,Hair Care Kit,UPI,2,899,683
+ORD-061,2026-07-05,Jul,North,Lucknow,Electronics,Smartphone,UPI,1,18999,14819
+ORD-062,2026-07-06,Jul,West,Ahmedabad,Beauty,Hair Care Kit,UPI,2,899,683
+ORD-063,2026-07-09,Jul,West,Mumbai,Beauty,Hair Care Kit,Card,2,899,683
+ORD-064,2026-07-15,Jul,South,Chennai,Beauty,Vitamin C Serum,UPI,1,699,245
+ORD-065,2026-07-16,Jul,West,Pune,Beauty,Sunscreen SPF 50,Cash on Delivery,4,499,679
+ORD-066,2026-07-19,Jul,North,Delhi,Electronics,Smartwatch,Cash on Delivery,1,3499,2274
+ORD-067,2026-07-20,Jul,West,Pune,Electronics,Wireless Earbuds,UPI,3,1999,3718
+ORD-068,2026-07-20,Jul,East,Patna,Clothing,Casual Shirt,UPI,2,1299,1299
+ORD-069,2026-07-24,Jul,North,Jaipur,Beauty,Vitamin C Serum,Card,1,699,245
+ORD-070,2026-07-26,Jul,East,Kolkata,Beauty,Perfume 50ml,UPI,1,1199,480
+ORD-071,2026-07-31,Jul,East,Bhubaneswar,Beauty,Hair Care Kit,Card,1,899,342
+ORD-072,2026-08-04,Aug,North,Delhi,Electronics,Smartwatch,Card,1,3499,2274
+ORD-073,2026-08-05,Aug,West,Pune,Beauty,Vitamin C Serum,UPI,3,699,734
+ORD-074,2026-08-22,Aug,South,Chennai,Home & Kitchen,Study Lamp,Card,2,1199,1247
+ORD-075,2026-08-23,Aug,South,Hyderabad,Home & Kitchen,Mixer Grinder,UPI,3,3299,6334
+ORD-076,2026-08-24,Aug,North,Delhi,Clothing,Casual Shirt,UPI,1,1299,650
+ORD-077,2026-08-26,Aug,North,Jaipur,Electronics,Bluetooth Speaker,UPI,2,2499,2999
+ORD-078,2026-08-28,Aug,South,Chennai,Clothing,Cotton Kurta,UPI,1,999,480
+ORD-079,2026-09-04,Sep,West,Ahmedabad,Home & Kitchen,Study Lamp,Cash on Delivery,2,1199,1247
+ORD-080,2026-09-04,Sep,South,Chennai,Clothing,Cotton Kurta,UPI,1,999,480
+ORD-081,2026-09-11,Sep,South,Bengaluru,Electronics,Smartwatch,UPI,1,3499,2274
+ORD-082,2026-09-17,Sep,South,Chennai,Clothing,Denim Jeans,Cash on Delivery,1,1899,987
+ORD-083,2026-09-20,Sep,South,Bengaluru,Clothing,Casual Shirt,Card,1,1299,650
+ORD-084,2026-09-28,Sep,East,Kolkata,Electronics,Smartphone,Cash on Delivery,1,18999,14819
+ORD-085,2026-10-01,Oct,West,Pune,Electronics,Smartphone,UPI,1,18999,14819
+ORD-086,2026-10-02,Oct,North,Delhi,Home & Kitchen,Bedsheet Set,Card,1,1499,750
+ORD-087,2026-10-06,Oct,North,Delhi,Home & Kitchen,Study Lamp,UPI,3,1199,1870
+ORD-088,2026-10-07,Oct,West,Mumbai,Electronics,Power Bank 20000mAh,Card,4,1599,3710
+ORD-089,2026-10-17,Oct,North,Delhi,Electronics,Wireless Earbuds,UPI,1,1999,1239
+ORD-090,2026-10-17,Oct,East,Kolkata,Home & Kitchen,Stainless Bottle Set,Card,1,799,360
+ORD-091,2026-10-21,Oct,West,Ahmedabad,Home & Kitchen,Stainless Bottle Set,UPI,1,799,360
+ORD-092,2026-10-22,Oct,West,Ahmedabad,Home & Kitchen,Study Lamp,UPI,2,1199,1247
+ORD-093,2026-10-24,Oct,East,Kolkata,Clothing,Sneakers,UPI,4,2499,5498
+ORD-094,2026-10-28,Oct,South,Chennai,Clothing,Sneakers,Card,2,2499,2749
+ORD-095,2026-10-30,Oct,West,Mumbai,Electronics,Smartwatch,Card,2,3499,4549
+ORD-096,2026-11-04,Nov,South,Bengaluru,Clothing,Sneakers,UPI,2,2499,2749
+ORD-097,2026-11-06,Nov,East,Patna,Electronics,Bluetooth Speaker,UPI,2,2499,2999
+ORD-098,2026-11-08,Nov,South,Chennai,Clothing,Casual Shirt,UPI,1,1299,650
+ORD-099,2026-11-08,Nov,South,Chennai,Electronics,Smartwatch,UPI,2,3499,4549
+ORD-100,2026-11-10,Nov,West,Mumbai,Beauty,Perfume 50ml,UPI,3,1199,1439
+ORD-101,2026-11-11,Nov,North,Jaipur,Home & Kitchen,Bedsheet Set,Card,2,1499,1499
+ORD-102,2026-11-14,Nov,South,Bengaluru,Electronics,Wireless Earbuds,Cash on Delivery,2,1999,2479
+ORD-103,2026-11-18,Nov,West,Pune,Clothing,Denim Jeans,Cash on Delivery,1,1899,987
+ORD-104,2026-11-20,Nov,West,Mumbai,Clothing,Sneakers,Cash on Delivery,1,2499,1374
+ORD-105,2026-11-23,Nov,North,Jaipur,Clothing,Sneakers,Cash on Delivery,3,2499,4123
+ORD-106,2026-11-29,Nov,East,Patna,Clothing,Sneakers,Card,2,2499,2749
+ORD-107,2026-11-30,Nov,North,Lucknow,Beauty,Vitamin C Serum,UPI,2,699,489
+ORD-108,2026-12-02,Dec,West,Ahmedabad,Beauty,Hair Care Kit,Card,3,899,1025
+ORD-109,2026-12-05,Dec,South,Hyderabad,Beauty,Vitamin C Serum,Cash on Delivery,1,699,245
+ORD-110,2026-12-08,Dec,North,Jaipur,Beauty,Perfume 50ml,Cash on Delivery,1,1199,480
+ORD-111,2026-12-09,Dec,South,Chennai,Clothing,Denim Jeans,UPI,1,1899,987
+ORD-112,2026-12-12,Dec,North,Lucknow,Beauty,Hair Care Kit,Cash on Delivery,2,899,683
+ORD-113,2026-12-12,Dec,North,Lucknow,Electronics,Power Bank 20000mAh,UPI,2,1599,1855
+ORD-114,2026-12-15,Dec,North,Jaipur,Beauty,Hair Care Kit,UPI,3,899,1025
+ORD-115,2026-12-15,Dec,West,Mumbai,Electronics,Wireless Earbuds,Cash on Delivery,1,1999,1239
+ORD-116,2026-12-21,Dec,South,Hyderabad,Clothing,Denim Jeans,UPI,2,1899,1975
+ORD-117,2026-12-22,Dec,North,Jaipur,Home & Kitchen,Stainless Bottle Set,UPI,3,799,1079
+ORD-118,2026-12-24,Dec,West,Ahmedabad,Clothing,Cotton Kurta,Cash on Delivery,2,999,959
+ORD-119,2026-12-24,Dec,North,Lucknow,Electronics,Smartwatch,Cash on Delivery,2,3499,4549
+ORD-120,2026-12-26,Dec,South,Chennai,Beauty,Perfume 50ml,UPI,3,1199,1439
