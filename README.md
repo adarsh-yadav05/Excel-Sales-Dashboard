@@ -1,4 +1,4 @@
-# Excel Sales Dashboard (INR)
+# Excel Sales Dashboard
 
 A simple, clean **Microsoft Excel Sales Dashboard** analyzing **120 retail orders** across **Jan 2026 – Dec 2026**, with all values formatted in **Indian Rupees (₹)**.
 
@@ -14,9 +14,9 @@ A simple, clean **Microsoft Excel Sales Dashboard** analyzing **120 retail order
 
 ## Files in This Repository
 
-- **`Basic_Sales_Dashboard_INR.xlsx`** — Main Excel workbook (3 sheets: `Dashboard`, `Summary`, `Sales_Data`).
+- **`Basic_Sales_Dashboard.xlsx`** — Main Excel workbook (3 sheets: `Dashboard`, `Summary`, `Sales_Data`).
 - **`Basic_Dashboard_Preview.pdf`** — One-page landscape PDF export of the dashboard.
-- **`basic_sales_inr.csv`** — Source dataset (120 retail orders).
+- **`basic_sales.csv`** — Source dataset (120 retail orders).
 
 ## Workbook Structure
 
@@ -37,6 +37,6 @@ A simple, clean **Microsoft Excel Sales Dashboard** analyzing **120 retail order
 
 ## How to Use
 
-1. Download and open `Basic_Sales_Dashboard_INR.xlsx` in Microsoft Excel.
+1. Download and open `Basic_Sales_Dashboard.xlsx` in Microsoft Excel.
 2. Browse the `Dashboard` tab for the visual overview.
 3. To update the dashboard, edit or add rows in `Sales_Data` (extend the ranges in `Summary` if adding past row 121) and all KPIs and charts update automatically.
